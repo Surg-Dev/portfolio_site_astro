@@ -13,7 +13,19 @@ export default defineConfig({
 
   markdown: {
       remarkPlugins: [[remarkMath, { singleDollarTextMath: true }]],
-      rehypePlugins: [rehypeKatex]
+      rehypePlugins: [[rehypeKatex, 
+        
+        {macros: {
+            "\\NP": "\\mathsf{NP}",
+            "\\P": "\\mathsf{P}",
+            "\\coNP": "\\mathsf{coNP}",
+            "\\ZPP": "\\mathsf{ZPP}",
+            "\\RP": "\\mathsf{RP}",
+            "\\coRP": "\\mathsf{coRP}",
+            "\\BPP": "\\mathsf{BPP}",
+            "\\BQP": "\\mathsf{BQP}",
+            "\\PH": "\\mathsf{PH}"
+        }}]]
   },
 
   adapter: cloudflare()
