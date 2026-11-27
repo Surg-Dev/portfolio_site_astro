@@ -11,7 +11,7 @@ keywords:
 ---
 <link href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css" rel="stylesheet">
 
-There's been quite a bit of chaos(?) in the math/TCS space. AI can solve many open problems, conjectures, and the like without much effort from an individual. At the same time, the frontier labs which work on much stronger models, with much more compute capabilities (read: money) are solving major open problems across our fields.
+There's been quite a bit of chaos(?) in the math/TCS space. AI can solve many open problems, conjectures, and the like without much effort from an individual. We see the frontier labs, which work on much stronger models, with much more compute capabilities (read: money), are solving major open problems across our fields.
 
 It's been annoying to see people assuming our entire industry will fall if $P=\NP$ or, more recently, if $P=BQP$. So I provide here a quick primer on what these letters mean and what we've assumed in our world to build safe systems.
 
@@ -33,7 +33,7 @@ $\BQP$ - "✨Quantum✨ Bounded-Error Polytime": This argues that a quantum circ
 
 ## Problems we care about
 
-We built several cryptography systems based on problems that are seemingly hard to find answers for but easy to verify if you have the right answer. Consider factoring: I give you an integer $N$ and I want you to find the prime factors. It's easy to show that this is in $\coNP \cap \NP$. If I want to see if there is a prime factor of $N$ less than $k$, the certificate is the same for both $\coNP$ and $\NP$: the prime factorization. If theres no prime $d$ such that $d<k$, you can verify it easily. At the same time, we haven't found an algorithm for factoring that is polynomial in the number of bits required to represent $\P$. At the same time, we have no evidence that this problem is $\NP$-Hard, placing it in this limbo state.
+We built several cryptography systems based on problems that are seemingly hard to find answers for but easy to verify if you have the right answer. Consider factoring: I give you an integer $N$ and I want you to find the prime factors. It's easy to show that this is in $\coNP \cap \NP$. If I want to see if there is a prime factor of $N$ less than $k$, the certificate is the same for both $\coNP$ and $\NP$: the prime factorization. If theres no prime $d$ such that $d<k$, you can verify it easily. At the same time, we haven't found an algorithm for factoring that is polynomial in the number of bits required to represent $\P$. On the other hand, we have no evidence that this problem is $\NP$-Hard, placing it in this limbo state.
 
 RSA cryptography is based on given a large number that is factored by two very large primes. Certainly, because finding factors is as hard as $O(\sqrt{N})$ naively, it was a relatively safe cryptosystem for large enough keys, though it has been surpassed by more advanced systems like ECC and more.
 
