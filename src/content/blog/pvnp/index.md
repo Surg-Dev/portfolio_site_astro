@@ -28,7 +28,7 @@ $coNP$ - "Complement-NP": $NP$ works with decision problems, "Does the SAT formu
 
 $ZPP, RP, coRP,BPP$ - Randomization classes: We have found a collection of randomized algorithms that provably defeat deterministic ones, but a lot of effort is then spent to show that the randomization isn't required (derandomization). Granted, because of the power we can observe, we don't know whether any of these classes are equal to $P$, because they clearly do "something else". $ZPP$ is the class of algorithms that always returns an answer in polynomial *expected* time. $RP$ returns no if the answer is no always, but yes if the answer is yes with probability 1/2. $coRP$ is the reverse of this. $BPP$ relaxes this and states that if the correct answer is yes, it is more likely (e.g. $p\geq2/3$) it returns yes, and less likely to return no ($p<1/3$). $RP, coRP, BPP$ are all polynomial time deterministically.
 
-$QBP$ - "✨Quantum✨ Bounded-Error Polytime": This argues that a quantum circuit that solves a problem with the same conditions as $BPP$. If we showed that $P\neq QBP$ then this would be a case of quantum supremacy.
+$BQP$ - "✨Quantum✨ Bounded-Error Polytime": This argues that a quantum circuit that solves a problem with the same conditions as $BPP$. If we showed that $P\neq BQP$ then this would be a case of quantum supremacy.
 
 ## Problems we care about
 
