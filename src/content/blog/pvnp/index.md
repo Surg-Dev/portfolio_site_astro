@@ -13,7 +13,7 @@ keywords:
 
 There's been quite a bit of chaos(?) in the math/TCS space. AI can solve many open problems, conjectures, and the like without much effort from an individual. We see the frontier labs, which work on much stronger models, with much more compute capabilities (read: money), are solving major open problems across our fields.
 
-It's been annoying to see people assuming our entire industry will fall if $P=\NP$ or, more recently, if $P=BQP$. So I provide here a quick primer on what these letters mean and what we've assumed in our world to build safe systems.
+It's been annoying to see people assuming our entire industry will fall if $\P=\NP$ or, more recently, if $\P=\BQP$. So I provide here a quick primer on what these letters mean and what we've assumed in our world to build safe systems.
 
 ## Complexity Classes 
 
